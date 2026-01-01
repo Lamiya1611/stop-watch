@@ -1,0 +1,27 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:black;
+}
+.btn{
+    background-color: #2b2a27;
+    color: white;
+    border-radius: 5px;
+    font-family: consolas, monospace;
+    border: 2px solid white;
+}
+#time{
+    font-size: 75px;
+    color:white;
+    font-family: consolas, monospace;
+}
+#container{
+    text-align: center;
+    background-color: #222222;
+    height: 130px;
+    width: 400px;
+    border-radius: 40px;
+    border: 3px solid white;
+    
+}
